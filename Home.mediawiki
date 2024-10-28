@@ -8,8 +8,8 @@ class Reward:
 
     def reward_function(self, params):
 
-        # Import package (needed for heading)
-        import math
+        # # Import package (needed for heading)
+        # import math
 
         ################## HELPER FUNCTIONS ###################
 
